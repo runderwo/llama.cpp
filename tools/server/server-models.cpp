@@ -379,6 +379,11 @@ void server_model_meta::update_caps(const common_params & base) {
             "LLAMA_ARG_MMPROJ_AUTO",
             "LLAMA_ARG_HF_REPO",
             "LLAMA_ARG_HF_FILE",
+            "LLAMA_ARG_CPU_MOE",
+            "LLAMA_ARG_N_CPU_MOE",
+            "LLAMA_ARG_MOE_CACHE_MIB",
+            "LLAMA_ARG_MOE_CACHE_CPU_SHARE",
+            "LLAMA_ARG_MOE_CACHE_REBALANCE",
         });
         params.offline = true;
         common_models_handler handler = common_models_handler_init(params, LLAMA_EXAMPLE_SERVER);
