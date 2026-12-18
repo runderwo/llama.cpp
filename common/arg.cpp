@@ -3947,7 +3947,7 @@ common_params_context common_params_parser_init(common_params & params, llama_ex
             }
             params.sleep_idle_seconds = value;
         }
-    ).set_examples({LLAMA_EXAMPLE_SERVER}));
+    ).set_env("LLAMA_ARG_SLEEP_IDLE_SECONDS").set_examples({LLAMA_EXAMPLE_SERVER}));
     add_opt(common_arg(
         {"--simple-io"},
         "use basic IO for better compatibility in subprocesses and limited consoles",
